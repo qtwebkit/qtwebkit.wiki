@@ -121,13 +121,11 @@ run-webkit-tests does not keep unknown environment variables, e.g. `JSC_useJIT=0
 ```
 WebKitBuild/Release/bin/DumpRenderTree -v LayoutTests/fast/shrink-wrap/rect-shrink-wrap.html
 
-
-### Troubleshoot
-* With recent Perl versions you must install CGI module explicitly
-
 # GTK
 TEST_RUNNER_TEST_PLUGIN_PATH= TEST_RUNNER_INJECTED_BUNDLE_FILENAME=WebKitBuild/Release/lib/libTestRunnerInjectedBundle.so WebKitBuild/Release/bin/WebKitTestRunner -v -p LayoutTests/fast/shrink-wrap/rect-shrink-wrap.html
 ```
+### Troubleshoot
+* With recent Perl versions you must install CGI module explicitly
 
 # Running JSC tests
 
