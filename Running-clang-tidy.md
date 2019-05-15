@@ -29,7 +29,7 @@ find Source/ -ipath '*qt*.cpp' -exec \
 
 ### modernize-use-override
 
-* Don't add `override` to dtors
+* ~~Don't add `override` to dtors~~ Fixed in upstream
 * Add `final` in `final` classes
 
 ### modernize-loop-convert
