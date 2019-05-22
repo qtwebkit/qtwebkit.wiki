@@ -18,7 +18,10 @@
 * WebKit1 API of QtWebKit provides direct R/W access to DOM from C++ code, allowing to write high-performance tools. 
 * It also provides facilities for off-screen rendering, which is used by projects like PhantomJS
 
-### Use case 5: Legacy applications
+### Use case 5: Integration with QGraphicsView
+* While QGraphicsView is superceded by QtQuick 2, based on Qt Scene Graph, it still has some unique features which may be crucial for some applications. QtWebKit provides QGraphicsWebView class which allows to have web view inside QGraphicsView scene without overhead of proxy widget.
+
+### Use case 6: Legacy applications
 * There is a lot of code written with use of QtWebKit API. However, QtWebKit branch currently maintained by Qt Project cannot receive security updates anymore, because it lags too far behind WebKit upstream.
 
 See also (same titled) letter by Milian Wolff: https://lists.webkit.org/pipermail/webkit-qt/2013-July/003791.html
