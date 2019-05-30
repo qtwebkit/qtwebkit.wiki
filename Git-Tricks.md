@@ -8,7 +8,7 @@ To fix it, add `':!*ChangeLog*'` at the end of your command, e.g.
 
 Note that this approach can be used with other git commands as well, e.g.
 
-    git diff --diff-filter=M 947e2f9700188f64b2d8817ad7687e04cae3a712~1.. Source/ ':!*ChangeLog*'
+    git diff --diff-filter=M 947e2f970~1.. Source/ ':!*ChangeLog*'
 
 
 ### Partial revert of patch in git
