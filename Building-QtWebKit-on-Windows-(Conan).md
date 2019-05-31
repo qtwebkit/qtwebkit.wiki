@@ -8,7 +8,7 @@ There is no need to repeat this steps for each build, just do it when you build 
 * Install Perl >= 5.14 (e.g. ActivePerl or StrawberryPerl)
 * Install Python 2.7 and Ruby >= 1.9
 * Download Ninja from https://github.com/ninja-build/ninja/releases and put ninja.exe into location that it is present in `%PATH%`
-* Install Conan (see https://www.conan.io/downloads)
+* Install Conan 0.24 with command `pip install conan==0.24.0`
 * Run 
 ```
 conan remote add qtproject https://api.bintray.com/conan/qtproject/conan --insert
