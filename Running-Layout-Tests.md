@@ -12,14 +12,14 @@ Normally you should use one of the following commands:
 # Add --no-show-results when running over SSH!
 
 # Run all tests with Release build
-Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=4 -p
+Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=8 -p
 
 # Run a few (e.g. failed) tests with Release build
-Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=4 -p \
+Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=8 -p \
     --results-directory=./tmp test1 test2 ...
 
 # Run all tests with Debug build
-Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=4 -p \
+Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=8 -p \
     --debug
 ```
 
