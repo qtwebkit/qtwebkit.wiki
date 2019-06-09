@@ -17,6 +17,8 @@ When you revert patches removing Qt code from WebKit, sometimes it is easier to 
 
     git show <commit> -- <path> | git apply --reverse
 
+Omitting `-- <path>` allows quickly reverting some commit in working tree without making revert commit, which may be useful for testing.
+
 Source: http://stackoverflow.com/questions/5669358/can-i-do-a-partial-revert-in-git
 
 ### Finding useful downstream QtWebKit patches
