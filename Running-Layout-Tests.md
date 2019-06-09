@@ -116,6 +116,10 @@ run-webkit-tests does not keep unknown environment variables, e.g. `JSC_useJIT=0
 * Fonts: `-use-test-fonts` option of QtTestBrowser to the rescue
 * Additional objects in JS runtime, for example `window.testRunner`, `window.eventSender`, `window.textInputController`
 
+### Why DRT and run-webkit-tests may have different results
+
+* HTTP tests have some black magic attached
+
 ### Running manually
 
 ```
