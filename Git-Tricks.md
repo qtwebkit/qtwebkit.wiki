@@ -33,3 +33,7 @@ Script that finds all patches in downstream QtWebKit repo, which were merged aft
 ### List Qt-specific source in format suitable for PlatformQt.cmake:
 
     find "$1" -name qt -type d -exec find {} -name '*.cpp' \;
+
+### Diff between current branch and commit in trunk, ignoring Qt-specific files
+
+    git diff e41e4829fe151f6ec0f8a98e8d4956deccb97733.. $(git diff e41e4829fe151f6ec0f8a98e8d4956deccb97733.. --stat --diff-filter=M --name-only | grep -iv qt)
