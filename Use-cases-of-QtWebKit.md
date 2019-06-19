@@ -4,7 +4,7 @@
 * QtWebKit has smaller binary size, because it shares a lot of code with Qt.
 * WebKit engine allows flexible customization of feature set, which allows to shrink binaries further by omitting unneeded code.
 * WebKit engine often supports different variants of platform integration code, which are used by different ports, allowing to write integration code for custom platforms without much hassle (e.g., custom MediaPlayer backends).
-* QtWebEngine is licensed under LPGLv3 which prohibits its use in locked-down devices.
+* QtWebEngine is licensed under LGPLv3 which prohibits its use in locked-down devices.
 
 ### Use case 2: Linux desktop
 * QtWebKit (especially WebKit1 version, i.e. QWebView and friends) is highly customizable on Qt level. This feature makes projects like KDEWebKit possible.
