@@ -15,7 +15,7 @@ You need to install:
 Optional dependencies:
 
 * `brew install fontconfig`;
-* `brew install woff` - for WOFF fonts support.
+* `brew install woff2` - for WOFF fonts support.
 
 ### Quick installation of some dependencies
 ```
