@@ -12,6 +12,11 @@ You need to install:
 * libpng
 * libjpeg or libjpeg-turbo
 
+Optional dependencies:
+
+* `brew install fontconfig`;
+* `brew install woff` - for WOFF fonts support.
+
 ### Quick installation of some dependencies
 ```
 # For buildng with Qt >= 5.10
