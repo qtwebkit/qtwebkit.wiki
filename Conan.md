@@ -11,7 +11,7 @@ Conan (https://conan.io/) is a package manager that we are using on Windows to i
 ## Conan recipes
 
 * ICU: https://github.com/vitallium/conan-icu, https://github.com/annulen/conan-icu
-* libxml2: https://github.com/vitallium/conan-libxml2, https://github.com/annulen/conan-libxml2
+* libxml2: https://github.com/vitallium/conan-libxml2-qt
 * libxslt: https://github.com/vitallium/conan-libxslt, https://github.com/annulen/conan-libxslt
 * zlib (only for MinGW): https://github.com/lasote/conan-zlib
 
