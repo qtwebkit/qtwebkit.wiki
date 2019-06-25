@@ -21,6 +21,11 @@ Note that recipe for zlib is taken from Conan upstream. There may be appropriate
 
 https://wiki.qt.io/Qt_5.13_Tools_and_Versions
 
+For Qt 5.13:
+* MSVC2015 (x86_64)
+* MSVC2017 (x86, x86_64)
+* MinGW 7.3 (i686-7.3.0-release-posix-dwarf-rt_v5-rev0, x86_64-7.3.0-release-posix-seh-rt_v5-rev0)
+
 ## Bintray Repository
 
 https://bintray.com/qtproject/conan/
