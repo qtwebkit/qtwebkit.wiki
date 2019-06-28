@@ -48,6 +48,11 @@ If you are not using system-wide installation of Qt, you should add `-DQt5_DIR=$
     cmake -DPORT=Qt -DCMAKE_BUILD_TYPE=Release \
         -DQt5_DIR=/opt/Qt5.8.0/5.8/gcc_64/lib/cmake/Qt5 ../..
 
+or
+
+    cmake -DPORT=Qt -DCMAKE_BUILD_TYPE=Release \
+        -DQt5_DIR=/usr/local/Qt-5.11.0/lib/cmake/Qt5 ../..
+
 Note: this manual previously suggested using CMAKE_PREFIX_PATH, but it may cause build errors related to misdetection of ICU libraries with Qt SDK 5.8.0 and 5.9.0
 
 ### Cross-compilation
