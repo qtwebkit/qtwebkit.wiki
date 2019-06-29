@@ -4,7 +4,9 @@ This is a work in progress; see https://trac.webkit.org/wiki/WebKitGTK/Releasing
 
 In snapshots repository:
 
-    git archive v5.212.0-alpha3 | xz -9 > qtwebkit-5.212.0-alpha3.tar.xz
+    git archive --prefix=qtwebkit-5.212.0-alpha3 v5.212.0-alpha3 | xz -9 > qtwebkit-5.212.0-alpha3.tar.xz
+
+**FIXME**: Turn it into script to prevent errors
 
 We used different procedure (see below), however make-dist.py is used when making snapshots, and we should use contents of snapshot repo exactly as what was tested by CI. This also saves us from possibility of inclusion of stray files.
 
