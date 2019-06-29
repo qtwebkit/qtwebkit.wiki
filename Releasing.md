@@ -2,6 +2,14 @@ This is a work in progress; see https://trac.webkit.org/wiki/WebKitGTK/Releasing
 
 ### Make tarball
 
+In snapshots repository:
+
+    git archive v5.212.0-alpha3 | xz -9 > qtwebkit-5.212.0-alpha3.tar.xz
+
+We used different procedure below, however make-dist.py is used when making snapshots, and we should use contents of snapshot repo exactly as what was tested by CI. This also saves us from possibility of inclusion of stray files.
+
+### Make tarball (old way)
+
 ```
 Tools/gtk/make-dist.py -t qtwebkit -p Qt --version tp3 -c Tools/qt/manifest.txt
 ```
