@@ -4,7 +4,7 @@ This is a work in progress; see https://trac.webkit.org/wiki/WebKitGTK/Releasing
 
 In snapshots repository:
 
-    git archive --prefix=qtwebkit-5.212.0-alpha3 v5.212.0-alpha3 | xz -9 > qtwebkit-5.212.0-alpha3.tar.xz
+    git archive --prefix=qtwebkit-5.212.0-alpha3/ v5.212.0-alpha3 | xz -9 > qtwebkit-5.212.0-alpha3.tar.xz
 
 **FIXME**: Turn it into script to prevent errors
 
