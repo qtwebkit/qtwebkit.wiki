@@ -10,9 +10,9 @@ Conan (https://conan.io/) is a package manager that we are using on Windows to i
 
 ## Conan recipes
 
-* ICU: https://github.com/vitallium/conan-icu, https://github.com/annulen/conan-icu
-* libxml2: https://github.com/vitallium/conan-libxml2-qt
-* libxslt: https://github.com/vitallium/conan-libxslt, https://github.com/annulen/conan-libxslt
+* ICU: ~~https://github.com/vitallium/conan-icu, https://github.com/annulen/conan-icu~~ https://github.com/qtwebkit/conan-icu
+* libxml2: ~~https://github.com/vitallium/conan-libxml2-qt~~ https://github.com/qtwebkit/conan-libxml2
+* libxslt: ~~https://github.com/vitallium/conan-libxslt, https://github.com/annulen/conan-libxslt~~ https://github.com/qtwebkit/conan-libxslt
 * zlib (only for MinGW): https://github.com/lasote/conan-zlib
 
 Note that recipe for zlib is taken from Conan upstream. There may be appropriate packages now for ICU, libxml2, and libxslt. However note, that 1) our (vitallium/annulen) recipes support MinGW and 2) our recipes use customized configuration options for libxml2
