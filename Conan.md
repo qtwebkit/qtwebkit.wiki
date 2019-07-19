@@ -1,8 +1,14 @@
 Conan (https://conan.io/) is a package manager that we are using on Windows to install 3rd party libraries in Coin.
 
-Package | Used version | Latest version
+## Maintenance dashboard
+
+Package | Deployed version | Latest version
 ------- | ------------ | -------------
-ICU | 64.2 | [![l](https://repology.org/badge/latest-versions/icu.svg)](https://repology.org/project/icu/versions)
+[ICU](https://github.com/qtwebkit/conan-icu) | 64.2 | [![](https://repology.org/badge/latest-versions/icu.svg)](https://repology.org/project/icu/versions)
+[libxml2](https://github.com/qtwebkit/conan-libxml2) | 2.9.9 | [![](https://repology.org/badge/latest-versions/libxml2.svg)](https://repology.org/project/libxml2/versions)
+[libxslt](https://github.com/qtwebkit/conan-libxslt) | 1.1.33 | [![](https://repology.org/badge/latest-versions/libxslt.svg)](https://repology.org/project/libxslt/versions)
+[libjpeg-turbo](https://github.com/qtwebkit/conan-libjpeg-turbo) | 2.0.2 | [![](https://repology.org/badge/latest-versions/libjpeg-turbo.svg)](https://repology.org/project/libjpeg-turbo/versions)
+
 
 
 ## Overview
