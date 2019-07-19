@@ -8,6 +8,7 @@ Package | Deployed version | Latest version
 [libxml2](https://github.com/qtwebkit/conan-libxml2) | 2.9.9 | [![](https://repology.org/badge/latest-versions/libxml2.svg)](https://repology.org/project/libxml2/versions)
 [libxslt](https://github.com/qtwebkit/conan-libxslt) | 1.1.33 | [![](https://repology.org/badge/latest-versions/libxslt.svg)](https://repology.org/project/libxslt/versions)
 [libjpeg-turbo](https://github.com/qtwebkit/conan-libjpeg-turbo) | 2.0.2 | [![](https://repology.org/badge/latest-versions/libjpeg-turbo.svg)](https://repology.org/project/libjpeg-turbo/versions)
+[zlib](https://github.com/qtwebkit/conan-zlib) | 1.2.11 | [![](https://repology.org/badge/latest-versions/zlib.svg)](https://repology.org/project/zlib/versions)
 
 
 
