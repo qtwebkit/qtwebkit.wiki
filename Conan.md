@@ -1,5 +1,10 @@
 Conan (https://conan.io/) is a package manager that we are using on Windows to install 3rd party libraries in Coin.
 
+Package | Used version | Latest version
+------- | ------------ | -------------
+ICU | 64.2 | [![l](https://repology.org/badge/latest-versions/icu.svg)](https://repology.org/project/icu/versions)
+
+
 ## Overview
 
 1. For each dependency we have a separate git repository with conan recipe
