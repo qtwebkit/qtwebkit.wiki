@@ -22,16 +22,13 @@ Package | Deployed version | Latest version
 
 ## Conan recipes
 
-* ICU: ~~https://github.com/vitallium/conan-icu, https://github.com/annulen/conan-icu~~ https://github.com/qtwebkit/conan-icu
-* libxml2: ~~https://github.com/vitallium/conan-libxml2-qt~~ https://github.com/qtwebkit/conan-libxml2
-* libxslt: ~~https://github.com/vitallium/conan-libxslt, https://github.com/annulen/conan-libxslt~~ https://github.com/qtwebkit/conan-libxslt
-* zlib (only for MinGW): https://github.com/lasote/conan-zlib
+Use links in dasboard above.
 
-Note that recipe for zlib is taken from Conan upstream. There may be appropriate packages now for ICU, libxml2, and libxslt. However note, that 1) our (vitallium/annulen) recipes support MinGW and 2) our recipes use customized configuration options for libxml2
+Note that libxslt recipe is original, and libxml2 configuration is heavily customized.
 
 ## Compilers and versions
 
-https://wiki.qt.io/Qt_5.13_Tools_and_Versions
+We need to match https://wiki.qt.io/Qt_5.13_Tools_and_Versions
 
 For Qt 5.13:
 * MSVC2015 (x86_64)
@@ -43,6 +40,8 @@ For Qt 5.13:
 https://bintray.com/qtproject/conan/
 
 ## Conan in Coin
+
+All files mentioned below are extracted to https://github.com/qtwebkit/coin-provisioning. AppVeyor is used to test changes before submitting them into qt5, and to generate manifest updates (produced as build artifact).
 
 ### Installation and setup of Conan
 
