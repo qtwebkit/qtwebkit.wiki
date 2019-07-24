@@ -1,5 +1,7 @@
 This is a work in progress; see https://trac.webkit.org/wiki/WebKitGTK/Releasing for example of good document
 
+* Check with https://github.com/qtwebkit/qtwebkit/wiki/Conan if dependencies are up to date in the latest Coin build
+
 ### Make tarball
 
 In snapshots repository:
