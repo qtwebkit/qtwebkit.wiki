@@ -10,6 +10,13 @@ Package | Deployed version | Latest version
 [libjpeg-turbo](https://github.com/qtwebkit/conan-libjpeg-turbo) | 2.0.2 | [![](https://repology.org/badge/latest-versions/libjpeg-turbo.svg)](https://repology.org/project/libjpeg-turbo/versions)
 [zlib](https://github.com/qtwebkit/conan-zlib) | 1.2.11 | [![](https://repology.org/badge/latest-versions/zlib.svg)](https://repology.org/project/zlib/versions)
 
+Not yet in production:
+
+Package | Deployed version | Latest version
+------- | ------------ | -------------
+[libgpg-error](https://github.com/qtwebkit/conan-libgpg-error) | 1.36 | [![](https://repology.org/badge/latest-versions/libgpg-error.svg)](https://repology.org/project/libgpg-error/versions)
+[libgcrypt](https://github.com/qtwebkit/conan-libgcrypt) | 1.8.4 | [![](https://repology.org/badge/latest-versions/libgcrypt.svg)](https://repology.org/project/libgcrypt/versions)
+
 
 
 ## Overview
