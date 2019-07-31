@@ -2,22 +2,15 @@ Conan (https://conan.io/) is a package manager that we are using on Windows to i
 
 ## Maintenance dashboard
 
-Package | Deployed version | Latest version
-------- | ------------ | -------------
-[ICU](https://github.com/qtwebkit/conan-icu) | 64.2 | [![](https://repology.org/badge/latest-versions/icu.svg)](https://repology.org/project/icu/versions)
-[libxml2](https://github.com/qtwebkit/conan-libxml2) | 2.9.9 | [![](https://repology.org/badge/latest-versions/libxml2.svg)](https://repology.org/project/libxml2/versions)
-[libxslt](https://github.com/qtwebkit/conan-libxslt) | 1.1.33 | [![](https://repology.org/badge/latest-versions/libxslt.svg)](https://repology.org/project/libxslt/versions)
-[libjpeg-turbo](https://github.com/qtwebkit/conan-libjpeg-turbo) | 2.0.2 | [![](https://repology.org/badge/latest-versions/libjpeg-turbo.svg)](https://repology.org/project/libjpeg-turbo/versions)
-[zlib](https://github.com/qtwebkit/conan-zlib) | 1.2.11 | [![](https://repology.org/badge/latest-versions/zlib.svg)](https://repology.org/project/zlib/versions)
-
-Not yet in production:
-
-Package | Deployed version | Latest version
-------- | ------------ | -------------
-[libgpg-error](https://github.com/qtwebkit/conan-libgpg-error) | [![Bintray](https://api.bintray.com/packages/qtproject/conan/libgpg-error%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/libgpg-error%3Aqtproject/_latestVersion) | [![](https://repology.org/badge/latest-versions/libgpg-error.svg)](https://repology.org/project/libgpg-error/versions)
-[libgcrypt](https://github.com/qtwebkit/conan-libgcrypt) | 1.8.4 | [![](https://repology.org/badge/latest-versions/libgcrypt.svg)](https://repology.org/project/libgcrypt/versions)
-
-
+Package | Coin version | Bintray version | Latest version
+------- | ------------ | --------------- | --------------
+[icu](https://github.com/qtwebkit/conan-icu) | 64.2 | [![Bintray](https://api.bintray.com/packages/qtproject/conan/icu%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/icu%3Aqtproject/_latestVersion) | [![Repology](https://repology.org/badge/latest-versions/icu.svg)](https://repology.org/project/icu/versions)
+[libxml2](https://github.com/qtwebkit/conan-libxml2) | 2.9.9 | [![Bintray](https://api.bintray.com/packages/qtproject/conan/libxml2%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/libxml2%3Aqtproject/_latestVersion) | [![Repology](https://repology.org/badge/latest-versions/libxml2.svg)](https://repology.org/project/libxml2/versions)
+[libxslt](https://github.com/qtwebkit/conan-libxslt) | 1.1.33 | [![Bintray](https://api.bintray.com/packages/qtproject/conan/libxslt%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/libxslt%3Aqtproject/_latestVersion) | [![Repology](https://repology.org/badge/latest-versions/libxslt.svg)](https://repology.org/project/libxslt/versions)
+[libjpeg-turbo](https://github.com/qtwebkit/conan-libjpeg-turbo) | 2.0.2 | [![Bintray](https://api.bintray.com/packages/qtproject/conan/libjpeg-turbo%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/libjpeg-turbo%3Aqtproject/_latestVersion) | [![Repology](https://repology.org/badge/latest-versions/libjpeg-turbo.svg)](https://repology.org/project/libjpeg-turbo/versions)
+[zlib](https://github.com/qtwebkit/conan-zlib) | 1.2.11 | [![Bintray](https://api.bintray.com/packages/qtproject/conan/zlib%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/zlib%3Aqtproject/_latestVersion) | [![Repology](https://repology.org/badge/latest-versions/zlib.svg)](https://repology.org/project/zlib/versions)
+[libgpg-error](https://github.com/qtwebkit/conan-libgpg-error) | - | [![Bintray](https://api.bintray.com/packages/qtproject/conan/libgpg-error%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/libgpg-error%3Aqtproject/_latestVersion) | [![Repology](https://repology.org/badge/latest-versions/libgpg-error.svg)](https://repology.org/project/libgpg-error/versions)
+[libgcrypt](https://github.com/qtwebkit/conan-libgcrypt) | - | [![Bintray](https://api.bintray.com/packages/qtproject/conan/libgcrypt%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/libgcrypt%3Aqtproject/_latestVersion) | [![Repology](https://repology.org/badge/latest-versions/libgcrypt.svg)](https://repology.org/project/libgcrypt/versions)
 
 ## Overview
 
