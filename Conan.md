@@ -14,7 +14,7 @@ Not yet in production:
 
 Package | Deployed version | Latest version
 ------- | ------------ | -------------
-[libgpg-error](https://github.com/qtwebkit/conan-libgpg-error) | 1.36 | [![](https://repology.org/badge/latest-versions/libgpg-error.svg)](https://repology.org/project/libgpg-error/versions)
+[libgpg-error](https://github.com/qtwebkit/conan-libgpg-error) | [![Bintray](https://api.bintray.com/packages/qtproject/conan/libgpg-error%3Aqtproject/images/download.svg) ](https://bintray.com/qtproject/conan/libgpg-error%3Aqtproject/_latestVersion) | [![](https://repology.org/badge/latest-versions/libgpg-error.svg)](https://repology.org/project/libgpg-error/versions)
 [libgcrypt](https://github.com/qtwebkit/conan-libgcrypt) | 1.8.4 | [![](https://repology.org/badge/latest-versions/libgcrypt.svg)](https://repology.org/project/libgcrypt/versions)
 
 
