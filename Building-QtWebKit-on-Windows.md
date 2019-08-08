@@ -46,6 +46,12 @@ To build QtWebKit successfully you **must** follow these rules:
 
 To build JSC only, replace `build-webkit` with `build-jsc`.
 
+## Install QtWebKit
+Use the following command to install QtWebkit:
+
+ ```
+cmake -DCMAKE_INSTALL_PREFIX=C:\Qt\Qt5.6.0 -P WebKitBuild\Release\cmake_install.cmake
+
 # TODO: Running tests
 
 # FAQ
