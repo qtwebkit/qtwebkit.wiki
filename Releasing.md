@@ -46,3 +46,9 @@ Tools/gtk/make-dist.py -t qtwebkit -p Qt --version tp3 -c Tools/qt/manifest.txt
 ```
 CMAKE_PREFIX_PATH=/opt/Qt5.4.0/5.4/gcc_64 CC=/usr/bin/clang CXX=/usr/lib/ccache/clang++ Tools/gtk/make-dist.py ...
 ```
+
+### Binaries
+
+Mirror all artifacts from particular Coin build
+
+    wget -r -np -nH --cut-dirs=4 --reject="index.html*,*.mirrorlist" http://download.qt.io/snapshots/ci/qtwebkit/5.212/1567633290/
