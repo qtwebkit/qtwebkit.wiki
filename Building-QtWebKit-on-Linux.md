@@ -29,11 +29,9 @@ Optional dependencies:
 
 > A: See [[FAQ]]
 
-For Ubuntu use the next command
+For Ubuntu >= 18.04 use the following command:
 
-    sudo apt-get install build-essential perl python ruby flex gperf bison cmake \
-    ninja-build libfontconfig1-dev libicu-dev libsqlite3-dev zlib1g-dev libpng12-dev \
-    libjpeg-dev libxslt1-dev libxml2-dev libhyphen-dev
+    sudo apt-get build-dep libqt5webkit5
 
 You can then build QtWebKit with cmake:
 
