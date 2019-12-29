@@ -42,18 +42,18 @@ brew install ninja
 
 If you don't have `qmake` in your `$PATH`, you must provide the path to it via `-DQt5_DIR`:
 
-```
+```bash
 ./Tools/Scripts/build-webkit --qt --cmakeargs="-Wno-dev -DQt5_DIR=<path_to_your_Qt_installation>/lib/cmake/Qt5"
 ```
 
 In case of Qt >= 5.10 you may also need to help cmake with finding libjpeg-turbo. Following cmake arguments should be used:
-```
--DCMAKE_PREFIX_PATH=/usr/local/opt/jpeg-turbo
+```bash
+-DCMAKE_PREFIX_PATH=$(brew --prefix libjpeg-turbo)
 ```
 
 For example, if you have Qt 5.10 installed in `$HOME/Qt`, then the command will be:
-```
-./Tools/Scripts/build-webkit --qt --cmakeargs="-Wno-dev -DQt5_DIR=$HOME/Qt/5.10/clang_64/lib/cmake/Qt5 -DCMAKE_PREFIX_PATH=/usr/local/opt/jpeg-turbo"
+```bash
+./Tools/Scripts/build-webkit --qt --cmakeargs="-Wno-dev -DQt5_DIR=$HOME/Qt/5.10/clang_64/lib/cmake/Qt5 -DCMAKE_PREFIX_PATH=$(brew --prefix libjpeg-turbo)"
 ```
 
 Then you need to install resulting binaries. If your build was using ninja, run
