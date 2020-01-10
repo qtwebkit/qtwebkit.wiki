@@ -35,7 +35,7 @@ For Ubuntu >= 18.04 use the following command:
 
 For Fedora >= 30 use the following command:
 
-    sudo dnf install qt5-devel cmake ninja-build sqlite-devel libicu-devel ruby perl bison flex gperf libxml-devel libxslt-devel libjpeg-turbo-devel libpng-devel zlib-devel hyphen-devel glib2-devel gstreamer1-devel
+    sudo dnf install qt5-devel cmake ninja-build sqlite-devel libicu-devel ruby perl bison flex gperf libxml-devel libxslt-devel libjpeg-turbo-devel libpng-devel zlib-devel hyphen-devel glib2-devel gstreamer1-devel qt5 qt5-qtbase-private-devel
 
 You can then build QtWebKit with cmake:
 
