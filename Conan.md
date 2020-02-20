@@ -72,3 +72,11 @@ Manifests are used to compare checksums of all files in a package with reference
 https://github.com/qt/qt5/tree/5.13/coin/provisioning/common/windows/conan_manifests
 
 When Conan builds binary package, it produces manifests, which should be copied to qt5 repository. To update package in coin we should change required package versions in all conan files, and also update all mainfests.
+
+### Troubleshoot: provisioning errors in Coin
+
+If provisioning error happens, it's likely caused by one of two reasons:
+* Package in Bintray was overwritten and checksums in manifests don't match, or
+* there is an error when installing Conan from pip
+
+If package was written, quick fix is to download matching archive from https://bintray.com/qtproject/coin-provisioning, extract it's contents to ~/.conan/data and ... (describe steps, or better make a script which installs conan to virtualenv and reuploads)
