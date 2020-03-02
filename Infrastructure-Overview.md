@@ -42,7 +42,7 @@ https://github.com/qtwebkit/release-tests - this is helper repository which uses
 
 Conan is currently used to install some QtWebKit dependencies on Windows in Coin. It also can be used by end-users for [[building on Windows|Building-QtWebKit-on-Windows-(Conan)]], and plan is to make it more convenient, and ditch other way with precompiled archive. It's also planned to support Conan as the only way of using [[static QtWebKit|Building-static-libraries]] so that even novice users could do it without issues (debugging static setups over IRC or GitHub is extremely hard). 
 
-See [[Conan]] for more info.
+See [[Conan]] for more info. All repositories named as `qtwebkit/conan-*`, as well as `qtwebkit/coin-provisioning`, are related to this topic.
 
 ### WebKit SVN mirror
 
