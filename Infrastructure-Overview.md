@@ -1,4 +1,4 @@
-Warning: this page is a work in progree (as well as described infrastructure)
+**Warning**: this page is a work in progree (as well as described infrastructure)
 
 ### Development repository
 
@@ -28,7 +28,7 @@ Configuration of Coin:
     * Submodule hashes in used branch of product repo control which hashes of Qt modules are used. 
 * Now Coin supports [some configuration on the side of module repo](https://testresults.qt.io/coin/doc/configuration.html#qt-ci-for-module-maintainers), see `dependencies.yaml` and `module_config.yaml`, but these aren't used yet.
 
-Warning: https://testresults.qt.io/coin/ is not updated in real time, you can see build status and logs only after build finishes! Employees of The Qt Company should be reached when this information is desired urgently.
+**Warning**: https://testresults.qt.io/coin/ is not updated in real time, you can see build status and logs only after build finishes! Employees of The Qt Company should be reached when this information is urgently required.
 
 We are relying on Coin for following things:
 * Ensure successful compilation of code over platform and configurations supported by Qt
