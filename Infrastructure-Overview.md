@@ -8,7 +8,7 @@ It has Travis-CI attched which runs check-webkit-style on pull requests. For now
 
 ### Snapshots ("end-user") repository
 
-It's hosted by The Qt Company in the same way as other Qt modules and related project. Read-only mirror can be found at http://code.qt.io/cgit/qt/qtwebkit.git. This repository includes only subset of files and history of development repository. See https://github.com/qtwebkit/qtwebkit/wiki/Releasing#snapshots for information on how snapshots are created.
+It's hosted by The Qt Company in the same way as other Qt modules and related project. Read-only mirror can be found at http://code.qt.io/cgit/qt/qtwebkit.git. This repository includes only subset of files and history of development repository. See [[Releasing#snapshots|https://github.com/qtwebkit/qtwebkit/wiki/Releasing#snapshots]] for information on how snapshots are created.
 
 Snapshots repository is managed by Gerrit in the same way as with other Qt modules. Gerrit is sometimes used to accept contributions from Qt project members, which are then cherry-picked to stable branch of development repository.
 
@@ -24,6 +24,16 @@ We are relying on Coin for following things:
 * Produce snapshot and release binaries compatible with officially distibuted Qt binaries
 
 After successful build, Coin uploads binaries for platforms with Packaing flag to http://download.qt.io/snapshots/ci/qtwebkit/
+
+### release-tests
+
+https://github.com/qtwebkit/release-tests - this is helper repository which uses Travis CI to do smoke checks on binaries produced by Coin.
+
+### Conan
+
+Conan is currently used to install some QtWebKit dependencies on Windows in Coin. It also can be used by end-users for [[building on Windows|Building-QtWebKit-on-Windows-(Conan)]], and plan is to make it more convenient, and ditch other way with precompiled archive. It's also planned to support Conan as the only way of using [[static QtWebKit|Building-static-libraries]] so that even novice users could do it without issues (debugging static setups over IRC or GitHub is extremely hard). 
+
+See [[Conan]] for more info.
 
 ### WebKit SVN mirror
 
