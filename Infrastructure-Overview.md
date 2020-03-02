@@ -18,14 +18,17 @@ Patches approved in Gerrit are built and tested by Qt CI system - Coin.
 
 Coin is CI system developed and managed by The Qt Company. Sources are closed, however it's sometimes possible to persuade developers to get feature request implemented. It's less configurable then public CI services and relies a lot of pre-configured build stages, however it becomes more configurable over time.
 
-Configuration (to be expaneded):
+See https://wiki.qt.io/CI_Overview for some info.
+
+Configuration of Coin:
 * [qt5 repository](https://code.qt.io/cgit/qt/qt5.git) AKA "product repo":
     * coin/provisioning - scripts which install stuff to "tier1" VM images, resulting images are then used for builds
     * coin/platform_configs - controls which platforms, compilers, and Qt configure flags are in use. Currently `default.yaml` and `qtwebkit.yaml` affect QtWebKit.
     * Branches: wip/qtwebkit/5.212 of qt/qt5.git controls building of 5.212 branch of qt/qtqwebkit.git. It's may have customizations not included in official Qt branches, but differences should be as little as possible. `dev` branch of qt5 is used to build `dev` of qtwebkit.
     * Submodule hashes in used branch of product repo control which hashes of Qt modules are used. 
 * Now Coin supports [some configuration on the side of module repo](https://testresults.qt.io/coin/doc/configuration.html#qt-ci-for-module-maintainers), see `dependencies.yaml` and `module_config.yaml`, but these aren't used yet.
-* Warning: https://testresults.qt.io/coin/ is not updated in real time, you can see build status and logs only after build finishes! Employees of The Qt Company should be reached when this information is desired urgently.
+
+Warning: https://testresults.qt.io/coin/ is not updated in real time, you can see build status and logs only after build finishes! Employees of The Qt Company should be reached when this information is desired urgently.
 
 We are relying on Coin for following things:
 * Ensure successful compilation of code over platform and configurations supported by Qt
