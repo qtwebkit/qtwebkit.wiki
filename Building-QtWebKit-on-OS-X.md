@@ -14,8 +14,9 @@ You need to install:
 
 Optional dependencies:
 
-* `brew install fontconfig`;
+* `brew install webp` - for WebP image format support.
 * `brew install woff2` - for WOFF fonts support.
+openjpeg can also be installed when building qtwebkit-dev-wip
 
 ### Quick installation of some dependencies
 ```
