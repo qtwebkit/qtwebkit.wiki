@@ -4,7 +4,9 @@
 
 Git repository at https://github.com/qtwebkit/qtwebkit is primary place where development of Qt port happens. It's a full clone of upstream WebKit git repository, and thus is very large and has deep history going down to 2001. See ReadMe.md for description of branches which are important to Qt port.
 
-It has Travis-CI attched which runs check-webkit-style on pull requests. For now there is no actual CI which would build code and/or run tests.
+There are 2 CI services attached to this repo:
+# Travis-CI runs check-webkit-style on pull requests, without any compilation
+# GitHub Actions is doing complete build on macOS, more configurations to come
 
 ### Snapshots ("end-user") repository
 
