@@ -39,7 +39,9 @@ We are relying on Coin for following things:
 
 After successful build, Coin uploads binaries for platforms with Packaing flag to http://download.qt.io/snapshots/ci/qtwebkit/
 
-Configuration that Coin uses for particular build is controlled by the tip of special branch `wip/qtwebkit/$branchname` in `qt5`, for example `wip/qtwebkit/5.212` for `5.212` branch in snapsots repo. Tip of `wip/qtwebkit/5.212` is moved with force push by means of `Tools/qt/update-wip-qtwebkit-refs` script, which also creates a tag on move point and pushes it to https://github.com/qtwebkit/qt5. Name of created tag is `qtwebkit-$branchname-$timestamp`. Also, Coin prints hash of qt5 to build log.
+### Juggling with wip/qtwebkit/* branches
+
+When new patch is staged in `$branchname` of `qtwebkit`, Coin looks at special branch named like `wip/qtwebkit/$branchname` in `qt5` repo. For example, it looks at `wip/qtwebkit/5.212` for integration on `5.212` branch. Tip of `wip/qtwebkit/5.212` is moved with force push by means of `Tools/qt/update-wip-qtwebkit-refs` script, which also creates a tag on move target and pushes it to https://github.com/qtwebkit/qt5. Name of created tag is `qtwebkit-$branchname-$timestamp`. Also, Coin prints hash of qt5 to build log.
 
 **Moving wip/qtwebkit/5.212 is the only way to build a single branch of QtWebKit against different Qt versions**
 
