@@ -39,6 +39,8 @@ We are relying on Coin for following things:
 
 After successful build, Coin uploads binaries for platforms with Packaing flag to http://download.qt.io/snapshots/ci/qtwebkit/
 
+QtWebKit-specific commits, branches, and tags of qt5 can be found in https://github.com/qtwebkit/qt5.
+
 ### release-tests
 
 https://github.com/qtwebkit/release-tests - this is helper repository which uses Travis CI to do smoke checks on binaries produced by Coin.
