@@ -33,6 +33,8 @@ For example, if we are building against vQt 5.14.1 we need to do this in qt5 rep
 
 ### 6. Update number in release-tests to match directory of newly built artifacts, make sure that Travis is green
 
+### 7. Download QA archive from Bintray and do some manual testing
+
 If there is an error on any of steps, it needs to be fixed and then procedure repeated from the start.
 
 
