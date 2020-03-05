@@ -25,8 +25,9 @@ For example, if we want to build against vQt 5.14.1 we need to do this in qt5 re
 
 ### 6. Update `QTWEBKIT_BUILD_NUMBER` in `release-tests` to point to these new binaries
 
-Make sure that Travis is green.
+### 7. Make sure that Travis is green.
 
+***
 
 ## Appendix
 
