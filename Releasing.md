@@ -30,15 +30,13 @@ https://bintray.com/qtproject/qtwebkit-qa
 
 TODO: Make script or CI job that automates this step, using changelog text and reuploading artifacts from download.qt.io
 
-### 7. Push tag to GitHub and to snapshots repo
-
-If there is an error on any of steps, it needs to be fixed and then procedure repeated from the start.
-
-
-***
-
-### Binaries
-
-Mirror all artifacts from particular Coin build
+Mirror all artifacts from particular Coin build:
 
     wget -r -np -nH --cut-dirs=4 --reject="index.html*,*.mirrorlist" http://download.qt.io/snapshots/ci/qtwebkit/5.212/1567633290/
+
+### 7. Push tag to GitHub and to snapshots repo
+
+The end!
+***
+
+If there is an error on any of steps, it needs to be fixed and then procedure repeated from the start.
