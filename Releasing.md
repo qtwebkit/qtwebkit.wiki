@@ -36,35 +36,6 @@ If there is an error on any of steps, it needs to be fixed and then procedure re
 
 
 ***
-Old content of the page goes below this line
-***
-
-
-### Make tarball
-
-In snapshots repository:
-
-    Tools/qt/make-release.pl <version>
-
-Example:
-
-    Tools/qt/make-release.pl 5.212.0-alpha3
-
-NB: We used different procedure (see below), however make-dist.py is used when making snapshots, and we should use contents of snapshot repo exactly as what was tested by CI. This also saves us from possibility of inclusion of stray files.
-
-
-### Make tarball (old way)
-
-```
-Tools/gtk/make-dist.py -t qtwebkit -p Qt --version tp3 -c Tools/qt/manifest.txt
-```
-
-* `-t` sets base name of tarball
-* `-c` option unpacks generated `.tar` file and builds it
-* You may need to set environment variables when running `make-dist.py`, if default build options are not suitable, e.g.
-```
-CMAKE_PREFIX_PATH=/opt/Qt5.4.0/5.4/gcc_64 CC=/usr/bin/clang CXX=/usr/lib/ccache/clang++ Tools/gtk/make-dist.py ...
-```
 
 ### Binaries
 
