@@ -24,6 +24,8 @@ Follow steps of https://github.com/qtwebkit/qtwebkit/wiki/How-to-make-new-snapsh
 
 ### 5. Download QA archive from Bintray and do some manual testing
 
+https://bintray.com/qtproject/qtwebkit-qa
+
 ### 6. Create release on GitHub, upload binaries and source tarball to it
 
 ### 7. Push tag to GitHub and to snapshots repo
