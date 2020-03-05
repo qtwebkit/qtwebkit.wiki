@@ -26,7 +26,7 @@ Follow steps of https://github.com/qtwebkit/qtwebkit/wiki/How-to-make-new-snapsh
 
 ### 6. Create release on GitHub, upload binaries and source tarball to it
 
-### 9. Push tag to GitHub and to snapshots repo
+### 7. Push tag to GitHub and to snapshots repo
 
 If there is an error on any of steps, it needs to be fixed and then procedure repeated from the start.
 
