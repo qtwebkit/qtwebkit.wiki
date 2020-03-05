@@ -2,9 +2,14 @@
 
 This document describes the steps towards making a release.
 
+### 0. Update Conan dependencies if needed
+
+* Check with https://github.com/qtwebkit/qtwebkit/wiki/Conan if dependencies are up to date
+
 ### 1. The last commit before release
 
 * In qtwebkit-stable: update version number in ​`Source/cmake/OptionsQt.cmake`
+* Add changelog file?
 * In qtwebkit-5.212: merge qtwebkit-stable
 
 ### 2. Run final tests before release
@@ -44,7 +49,7 @@ Old content of the page goes below this line
 
 This is a work in progress; see https://trac.webkit.org/wiki/WebKitGTK/Releasing for example of good document
 
-* Check with https://github.com/qtwebkit/qtwebkit/wiki/Conan if dependencies are up to date in the latest Coin build
+
 
 ### Make tarball
 
