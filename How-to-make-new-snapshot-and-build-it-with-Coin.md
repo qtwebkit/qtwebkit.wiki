@@ -1,17 +1,6 @@
+This document describes steps need to create new "Import QtWebKit commit ..." commit in https://code.qt.io/cgit/qt/qtwebkit.git/log/?h=5.212 
 
-### 1. Make snapshot of qtwebkit-5.212
-
-* Run script in target repository being working directory, e.g.
-
-      ../WebKit/Tools/qt/make-snapshot.pl
-
-where `../WebKit` is path to original non-stripped repo.
-
-### 2. Push snapshot commit to Gerrit
-
-    git push gerrit HEAD:refs/for/5.212
-
-### 3. (Optional) Move wip/qtwebkit/5.212 branch of qt5 to proper commit
+### 1. (Optional) Move wip/qtwebkit/5.212 branch of qt5 to desirable commit
 
 For example, if we want to build against vQt 5.14.1 we need to do this in qt5 repo:
 
@@ -19,13 +8,33 @@ For example, if we want to build against vQt 5.14.1 we need to do this in qt5 re
 * `/path/to/Tools/qt/qtci-setup-submodules.sh v5.14.1
 * `/path/to//Tools/qt/update-wip-qtwebkit-refs gerrit <commit>`
 
-### 4. (Self-)approve snapshot commit (uploaded on step 2), and get it merged
+### 2. Make snapshot of qtwebkit-5.212
 
-### 5. Wait until new binaries appear on http://download.qt.io/snapshots/ci/qtwebkit/5.212/
+* Update snapshot repo
 
-### 6. Update `QTWEBKIT_BUILD_NUMBER` in `release-tests` to point to these new binaries
+      git checkout 5.212
+      git pull --rebase
 
-### 7. Make sure that Travis is green.
+* Still staying in snapshot repo, run script 
+
+      ../WebKit/Tools/qt/make-snapshot.pl
+
+where `../WebKit` is path to original non-stripped repo.
+
+* Push newly created commit to Gerrit
+
+    git push gerrit HEAD:refs/for/5.212
+
+* (Self-)approve snapshot commit (uploaded on step 2), and get it merged
+
+### 3. (Optional) Wait until artifacts are uploaded
+
+New binaries appear on http://download.qt.io/snapshots/ci/qtwebkit/5.212/. Upload is done once per day around 5 a.m. by MSK. If binaries do not appear, ask iieklund.
+
+### 4. (Optional) Smoke testing
+
+* Update `QTWEBKIT_BUILD_NUMBER` in `release-tests` to use number of these new binaries
+* Push and make sure that Travis build is green.
 
 ***
 
