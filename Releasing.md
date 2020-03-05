@@ -38,6 +38,4 @@ Mirror all artifacts from particular Coin build:
 * Send a message to announce the new release to webkit-qt@lists.webkit.org, maybe with a copy to interest@qt-project.org
 * Update links in IRC topic
 
-***
-
-If there is an error on any of steps, it needs to be fixed and then procedure repeated from the start.
+The end!
