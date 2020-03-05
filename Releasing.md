@@ -19,7 +19,7 @@ This document describes the steps towards making a release.
 * Run jsc tests
 
 ### 4. Integrate snapshot of qtwebkit-5.212 into snaposhots repo
-Follow steps of https://github.com/qtwebkit/qtwebkit/wiki/How-to-make-new-snapshot-and-build-it-with-Coin
+Follow instruction at https://github.com/qtwebkit/qtwebkit/wiki/How-to-make-new-snapshot-and-build-it-with-Coin
 * On step 1 make sure that Qt modules are used from oficially released Qt tag
 * Do optional steps 3, 4, 5
 
