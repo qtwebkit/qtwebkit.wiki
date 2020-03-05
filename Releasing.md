@@ -2,27 +2,29 @@
 
 This document describes the steps towards making a release.
 
-### 0. Update Conan dependencies if needed
+### 1. Update Conan dependencies if needed
 
 * Check with https://github.com/qtwebkit/qtwebkit/wiki/Conan if dependencies are up to date
 * If they aren't, build new packages and commit new manifests to `qt5` repo, as described on Conan page
 
-### 1. The last commit before release
+### 2. The last commit before release
 
 * In qtwebkit-stable: update version number in ​`Source/cmake/OptionsQt.cmake`
 * Add changelog file?
 * In qtwebkit-5.212: merge qtwebkit-stable
 
-### 2. Run final tests before release
+### 3. Run final tests before release
 
 * Run layout tests in release and debug
 * Run jsc tests
 
-### 6. Update number in release-tests to match directory of newly built artifacts, make sure that Travis is green
+### 4. Integrate snapshot of qtwebkit-5.212 into snaposhots repo
+Follow steps of https://github.com/qtwebkit/qtwebkit/wiki/How-to-make-new-snapshot-and-build-it-with-Coin
+* On step 3 make sure that Qt modules are used from oficially released Qt tag
 
-### 7. Download QA archive from Bintray and do some manual testing
+### 5. Download QA archive from Bintray and do some manual testing
 
-### 8. Create release on GitHub, upload binaries and source tarball to it
+### 6. Create release on GitHub, upload binaries and source tarball to it
 
 ### 9. Push tag to GitHub and to snapshots repo
 
