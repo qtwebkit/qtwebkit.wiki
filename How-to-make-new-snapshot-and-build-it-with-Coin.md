@@ -36,6 +36,10 @@ New binaries appear on http://download.qt.io/snapshots/ci/qtwebkit/5.212/. Uploa
 * Update `QTWEBKIT_BUILD_NUMBER` in `release-tests` to use number of these new binaries
 * Push and make sure that Travis build is green.
 
+### 5. (Optional) Download QA archive from Bintray and do some manual testing
+
+Artifacts from travis build are uploaded to https://bintray.com/qtproject/qtwebkit-qa
+
 ***
 
 ## Appendix
