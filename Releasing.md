@@ -28,6 +28,8 @@ https://bintray.com/qtproject/qtwebkit-qa
 
 ### 6. Create release on GitHub, upload binaries and source tarball to it
 
+TODO: Make script or CI job that automates this step, using changelog text and reuploading artifacts from download.qt.io
+
 ### 7. Push tag to GitHub and to snapshots repo
 
 If there is an error on any of steps, it needs to be fixed and then procedure repeated from the start.
