@@ -21,13 +21,9 @@ This document describes the steps towards making a release.
 ### 4. Integrate snapshot of qtwebkit-5.212 into snaposhots repo
 Follow steps of https://github.com/qtwebkit/qtwebkit/wiki/How-to-make-new-snapshot-and-build-it-with-Coin
 * On step 1 make sure that Qt modules are used from oficially released Qt tag
-* Do optional steps 3 and 4
+* Do optional steps 3, 4, 5
 
-### 5. Download QA archive from Bintray and do some manual testing
-
-https://bintray.com/qtproject/qtwebkit-qa
-
-### 6. Create release on GitHub, upload binaries and source tarball to it
+### 5. Create release on GitHub, upload binaries and source tarball to it
 
 TODO: Make script or CI job that automates this step, using changelog text and reuploading artifacts from download.qt.io
 
@@ -35,7 +31,7 @@ Mirror all artifacts from particular Coin build:
 
     wget -r -np -nH --cut-dirs=4 --reject="index.html*,*.mirrorlist" http://download.qt.io/snapshots/ci/qtwebkit/5.212/1567633290/
 
-### 7. Push tag to GitHub and to snapshots repo
+### 6. Push tag to GitHub and to snapshots repo
 
 The end!
 ***
