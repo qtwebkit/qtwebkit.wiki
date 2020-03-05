@@ -36,3 +36,30 @@ For example, if we want to build against vQt 5.14.1 we need to do this in qt5 re
 Manifest file controls what files from git repository end up in release tarball (as well as snapshots repositories here on Gihub and at code.qt.io). While simply skipping LayoutTests cuts off most of bloat, approach taken by WebKitGTK port with make-dist.py script allows to reduce size much further, and also get rid of files with dubious license.
 
 You can see current manifest at https://github.com/annulen/webkit/blob/qtwebkit-stable/Tools/qt/manifest.txt, it is loosely based on manifest of GTK port.
+
+
+### Make tarball (obsolete)
+
+In snapshots repository:
+
+    Tools/qt/make-release.pl <version>
+
+Example:
+
+    Tools/qt/make-release.pl 5.212.0-alpha3
+
+NB: We used different procedure (see below), however make-dist.py is used when making snapshots, and we should use contents of snapshot repo exactly as what was tested by CI. This also saves us from possibility of inclusion of stray files.
+
+
+### Make tarball (older way)
+
+```
+Tools/gtk/make-dist.py -t qtwebkit -p Qt --version tp3 -c Tools/qt/manifest.txt
+```
+
+* `-t` sets base name of tarball
+* `-c` option unpacks generated `.tar` file and builds it
+* You may need to set environment variables when running `make-dist.py`, if default build options are not suitable, e.g.
+```
+CMAKE_PREFIX_PATH=/opt/Qt5.4.0/5.4/gcc_64 CC=/usr/bin/clang CXX=/usr/lib/ccache/clang++ Tools/gtk/make-dist.py ...
+```
