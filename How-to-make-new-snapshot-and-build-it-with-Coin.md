@@ -1,9 +1,9 @@
 
 ### 1. Make snapshot of qtwebkit-5.212
 
-* Run script in target repository being working directory, e.g.:
+* Run script in target repository being working directory, e.g.
 
-    ../WebKit/Tools/qt/make-snapshot.pl
+      ../WebKit/Tools/qt/make-snapshot.pl
 
 where `../WebKit` is path to original non-stripped repo.
 
@@ -26,3 +26,12 @@ For example, if we want to build against vQt 5.14.1 we need to do this in qt5 re
 ### 6. Update `QTWEBKIT_BUILD_NUMBER` in `release-tests` to point to these new binaries
 
 Make sure that Travis is green.
+
+
+## Appendix
+
+### Manifest file
+
+Manifest file controls what files from git repository end up in release tarball (as well as snapshots repositories here on Gihub and at code.qt.io). While simply skipping LayoutTests cuts off most of bloat, approach taken by WebKitGTK port with make-dist.py script allows to reduce size much further, and also get rid of files with dubious license.
+
+You can see current manifest at https://github.com/annulen/webkit/blob/qtwebkit-stable/Tools/qt/manifest.txt, it is loosely based on manifest of GTK port.
