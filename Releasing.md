@@ -5,6 +5,7 @@ This document describes the steps towards making a release.
 ### 0. Update Conan dependencies if needed
 
 * Check with https://github.com/qtwebkit/qtwebkit/wiki/Conan if dependencies are up to date
+* If they aren't, build new packages and commit new manifests to `qt5` repo
 
 ### 1. The last commit before release
 
