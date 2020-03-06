@@ -33,7 +33,8 @@ New binaries appear on http://download.qt.io/snapshots/ci/qtwebkit/5.212/. Uploa
 
 ### 4. (Optional) Smoke testing
 
-* Update `QTWEBKIT_BUILD_NUMBER` in `release-tests` to use number of these new binaries
+* Put number of new build to `QTWEBKIT_BUILD_NUMBER`
+* Make sure that `PyQt5_VERSION` points to latest release
 * Push and make sure that Travis build is green.
 
 ### 5. (Optional) Download QA archive from Bintray and do some manual testing
