@@ -8,4 +8,12 @@
 conan remote add bincrafters https://api.bintray.com/conan/bincrafters/public-conan
 conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
 ```
+* Install Qt >= 5.6  (latest release preferred, e.g. you can get 5.14.1 from http://download.qt.io/archive/qt/5.14/5.14.1/)
 * 
+
+
+~~**WARNING:** Building in Cygwin is not supported. Building in MSYS2 shell is possible with 3rd party patches, and only for MinGW compiler. For MSVC, use cmd.exe shell only.~~ - is this still relevant?
+
+# Optional tools
+
+* [ninja](https://ninja-build.org) - significantly increases the compilation speed.
