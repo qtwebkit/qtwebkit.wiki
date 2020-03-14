@@ -14,6 +14,17 @@ conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
 
 ~~**WARNING:** Building in Cygwin is not supported. Building in MSYS2 shell is possible with 3rd party patches, and only for MinGW compiler. For MSVC, use cmd.exe shell only.~~ - is this still relevant?
 
-# Optional tools
+### Optional tools
 
 * [ninja](https://ninja-build.org) - significantly increases the compilation speed.
+
+### Build QtWebKit
+
+In command line window with properly set up environment run:
+```
+mkdir -p WebKitBuild/Release
+cd WebKitBuild/Release
+conan install ../../Tools/qt/conanfile.py
+cmake -DPORT=Qt -DCMAKE_BUILD_TYPE=Release -GNinja ../..
+ninja
+```
