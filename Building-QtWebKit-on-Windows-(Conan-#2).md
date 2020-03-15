@@ -13,9 +13,9 @@
 ### Optional tools
 - significantly increases the compilation speed.
 
-### Build QtWebKit
+### Build QtWebKit with MSVC
 
-In command line window with properly[*] set up environment run:
+In cmd.exe window with properly[*] set up environment run:
 ```
 mkdir build
 cd build
@@ -27,3 +27,16 @@ cmake -DQT_CONAN_DIR=. -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_pat
 ninja
 ```
 [*] https://doc.qt.io/qt-5/windows-building.html#step-3-set-the-environment-variables
+
+### Build QtWebKit with MinGW (not tested yet)
+In MSYS shell with right gcc and g++ compilers in $PATH run
+```
+mkdir build
+cd build
+conan remote add bincrafters https://api.bintray.com/conan/bincrafters/public-conan
+conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
+conan install ../Tools/qt/conanfile.py
+./activate.sh
+cmake -DQT_CONAN_DIR=. -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
+ninja
+```
