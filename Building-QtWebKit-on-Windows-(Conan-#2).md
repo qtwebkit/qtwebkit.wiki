@@ -22,6 +22,7 @@ cd build
 conan remote add bincrafters https://api.bintray.com/conan/bincrafters/public-conan
 conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
 conan install ../Tools/qt/conanfile.py
+activate.bat
 cmake -DQT_CONAN_DIR=. -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
 ninja
 ```
