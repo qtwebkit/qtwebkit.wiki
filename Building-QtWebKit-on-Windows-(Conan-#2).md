@@ -24,7 +24,6 @@ In command line window with properly[*] set up environment run:
 ```
 mkdir build
 cd build
-conan install ../Tools/qt/conanfile.py
 cmake -DPORT=Qt -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
 ninja
 ```
