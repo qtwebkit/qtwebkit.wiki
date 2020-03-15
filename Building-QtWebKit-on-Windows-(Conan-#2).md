@@ -19,7 +19,10 @@ In command line window with properly[*] set up environment run:
 ```
 mkdir build
 cd build
-cmake -DRUN_CONAN=ON -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
+conan remote add bincrafters https://api.bintray.com/conan/bincrafters/public-conan
+conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
+conan install ../Tools/qt/conanfile.py
+cmake -DQT_CONAN_DIR=. -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
 ninja
 ```
 [*] https://doc.qt.io/qt-5/windows-building.html#step-3-set-the-environment-variables
