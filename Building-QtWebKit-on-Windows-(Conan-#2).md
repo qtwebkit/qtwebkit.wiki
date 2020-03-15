@@ -24,7 +24,7 @@ In command line window with properly[*] set up environment run:
 ```
 mkdir build
 cd build
-cmake -DPORT=Qt -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
+cmake -DRUN_CONAN=ON -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
 ninja
 ```
 [*] https://doc.qt.io/qt-5/windows-building.html#step-3-set-the-environment-variables
