@@ -4,11 +4,6 @@
 * Install CMake
 * Install latest Python 3.x
 * Install Conan with command `pip3 install conan`
-* Run 
-```
-conan remote add bincrafters https://api.bintray.com/conan/bincrafters/public-conan
-conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
-```
 * Install Qt >= 5.6  (latest release preferred, e.g. you can get 5.14.1 from http://download.qt.io/archive/qt/5.14/5.14.1/)
 * Install [ninja](https://ninja-build.org) 
 
