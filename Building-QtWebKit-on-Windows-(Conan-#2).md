@@ -1,3 +1,5 @@
+This instruction requires `windows_ci` branch!
+
 ### Preparation
 
 * Install C++ compiler - Visual Studio >= 2015 or MinGW
