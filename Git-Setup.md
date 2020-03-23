@@ -21,6 +21,17 @@ If you are not working with layout tests, you can save a lot of space and speed 
         echo '!LayoutTests' >> .git/info/sparse-checkout
         git pull origin qtwebkit-dev-wip
 
+### Miscellaneous options
+
+```
+git config --global pull.ff only
+```
+Disables automatic merge on pull. Use pull --rebase when updating your local work, or merge explicitly if you really need that.
+```
+git config --global protocol.version 2
+```
+Reduces amount of network transmissions when possible, default since git 2.26
+
 ### Use git-worktree to work with multiple branches in parallel
 
 Switching branches leads to full recompilation of the project. So, it's a better idea to have a separate `git worktree` for each branch you are working with. All worktrees share the same `.git` repository, so it's not duplicated
