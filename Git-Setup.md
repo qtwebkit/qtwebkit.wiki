@@ -1,7 +1,5 @@
 See also https://trac.webkit.org/wiki/UsingGitWithWebKit
 
-## Performance considerations
-
 ### Use latest version of git
 
 Performance of git is being constantly improved, in particular on huge repositories like WebKit's, so to make work more comfortable you should make sure you are using latest release (instead of e.g. one shipped by your Linux distro)
