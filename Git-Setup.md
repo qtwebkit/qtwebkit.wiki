@@ -19,6 +19,18 @@ If you are not working with layout tests, you can save a lot of space and speed 
         echo '!LayoutTests' >> .git/info/sparse-checkout
         git pull origin qtwebkit-dev-wip
 
+### Use git-worktree to work with multiple branches in parallel
+
+Switching branches leads to full recompilation of the project. So, it's a better idea to have a separate `git worktree` for each branch you are working with. All worktrees share the same `.git` repository, so it's not duplicated
+
+### Further reduce duplication of data by using reflinks (Linux)
+
+Currently there are two Linux filesystems which support copy-on-write deduplication (aka reflinks): Btrfs and XFS (the latter requires special option when creating filesystem initially). Using
+```
+duperemove -dr <path>
+```
+allows to deduplicate as much files as possible between separate worktrees and/or build directories. There is no possibility of breaking anything because when file is modififed, it's detached from its other references (unlike hardlinks when modifying shared file modifies it everywhere it's linked from)
+
 ### Miscellaneous options
 
 ```
@@ -33,15 +45,3 @@ Reduces amount of network transmissions when possible, default since git 2.26
 git config --global gui.spellingdictionary en_US
 ```
 Use English spellchecker in Git GUI.
-
-### Use git-worktree to work with multiple branches in parallel
-
-Switching branches leads to full recompilation of the project. So, it's a better idea to have a separate `git worktree` for each branch you are working with. All worktrees share the same `.git` repository, so it's not duplicated
-
-### Further reduce duplication of data by using reflinks (Linux)
-
-Currently there are two Linux filesystems which support copy-on-write deduplication (aka reflinks): Btrfs and XFS (the latter requires special option when creating filesystem initially). Using
-```
-duperemove -dr <path>
-```
-allows to deduplicate as much files as possible between separate worktrees and/or build directories. There is no possibility of breaking anything because when file is modififed, it's detached from its other references (unlike hardlinks when modifying shared file modifies it everywhere it's linked from)
