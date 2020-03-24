@@ -38,6 +38,10 @@ git config --global pull.ff only
 ```
 Disables automatic merge on pull. Use pull --rebase when updating your local work, or merge explicitly if you really need that.
 ```
+git config --global rebase.autoSquash true
+```
+Automatically moves commits created with `git commit --fixup` or `git commit --squash`, i.e. enabled `--autosquash` option by default.
+```
 git config --global protocol.version 2
 ```
 Reduces amount of network transmissions when possible, default since git 2.26
