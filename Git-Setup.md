@@ -32,7 +32,6 @@ duperemove -dr <path>
 allows to deduplicate as much files as possible between separate worktrees and/or build directories. There is no possibility of breaking anything because when file is modififed, it's detached from its other references (unlike hardlinks when modifying shared file modifies it everywhere it's linked from)
 
 ### Miscellaneous options
-
 ```
 git config --global pull.ff only
 ```
@@ -49,3 +48,9 @@ Reduces amount of network transmissions when possible, default since git 2.26
 git config --global gui.spellingdictionary en_US
 ```
 Use English spellchecker in Git GUI.
+
+**For Windows users:**
+```
+git config --global core.autocrlf input
+```
+Automatically convert CRLF (Windows) line endings to LF (Unix) when committing files to git.
