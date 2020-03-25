@@ -15,6 +15,13 @@ This instruction requires `windows_ci` branch!
 ### Optional tools
 - significantly increases the compilation speed.
 
+### Experimental
+* cd Tools/qt/
+* py qtwebkit-windows.py -h (To show list of options then run as required)
+```
+py qtwebkit-windows.py --cmakeargs="-DCMAKE_BUILD_TYPE=DEBUG" --install --qt="C:\Qt\5.13.1\msvc2017_64\lib\cmake\Qt5"
+
+```
 ### Build QtWebKit with MSVC
 
 In cmd.exe window with properly[*] set up environment run:
