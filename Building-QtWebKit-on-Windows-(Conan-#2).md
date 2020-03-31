@@ -6,7 +6,7 @@ This instruction requires `windows_ci` branch!
 * Install CMake
 * Install latest Python 3.x
 * Install Conan with command `pip3 install conan`
-* Install Qt >= 5.6  (latest release preferred, e.g. you can get 5.14.1 from http://download.qt.io/archive/qt/5.14/5.14.1/)
+* Install Qt >= 5.6 (latest release preferred, e.g. you can get 5.14.1 from http://download.qt.io/archive/qt/5.14/5.14.1/)
 * Install [ninja](https://ninja-build.org) 
 
 
