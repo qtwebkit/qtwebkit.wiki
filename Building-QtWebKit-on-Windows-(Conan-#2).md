@@ -12,9 +12,6 @@ This instruction requires `windows_ci` branch!
 
 ~~**WARNING:** Building in Cygwin is not supported. Building in MSYS2 shell is possible with 3rd party patches, and only for MinGW compiler. For MSVC, use cmd.exe shell only.~~ - is this still relevant?
 
-### Optional tools
-- significantly increases the compilation speed.
-
 ### Experimental
 * cd Tools/qt/
 * py qtwebkit-windows.py -h (To show list of options then run as required)
