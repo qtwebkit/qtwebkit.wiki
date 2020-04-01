@@ -42,9 +42,9 @@ Some of the errors you might face during building with conan:
 
 ~~2. **Missing executables error**: if you get even after marked as resolved by conan. Check if the executable is present in <User_name>/.conan/data/installer/<executable_name>, make sure this location is appended to new %PATH% (after running activate.bat).~~
 
-2. **Missing DLL's** - After successful build when you try to open the executable you may encounter Missing Qt5Quick.dll etc. To solve this add <Your_QT_directory>/msvc20*_64/bin to PATH variable. Make sure you are using 64-bit Qt version or else the application fails to open.
+2. **Missing DLL's**: after successful build when you try to open the executable you may encounter `Missing Qt5Quick.dll` and similar errors. To solve this, add <Your_QT_directory>/msvc20*_64/bin to PATH variable, or use "Qt command line" (FIXME: exact name) link from main menu. You can also run windeployqt (FIXME). By default, 64-bit libraries are built, so make sure you are using 64-bit Qt version both on build steps and when running executables.
 
-FIXME: 32-bit builds.
+FIXME: How to make 32-bit builds?
 
 ### Build QtWebKit with MinGW (not tested yet)
 In MSYS shell with right gcc and g++ compilers in $PATH run
