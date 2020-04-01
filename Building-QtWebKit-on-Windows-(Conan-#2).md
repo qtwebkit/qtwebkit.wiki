@@ -44,6 +44,8 @@ Some of the errors you might face during building with conan:
 
 3. **Missing DLL's** - After successful build when you try to open the executable you may encounter Missing Qt5Quick.dll etc. To solve this add <Your_QT_directory>/msvc20*_64/bin to PATH variable. Make sure you are using 64-bit Qt version or else the application fails to open.
 
+FIXME: 32-bit builds.
+
 ### Build QtWebKit with MinGW (not tested yet)
 In MSYS shell with right gcc and g++ compilers in $PATH run
 ```
