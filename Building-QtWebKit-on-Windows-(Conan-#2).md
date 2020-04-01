@@ -36,13 +36,13 @@ ninja
 ```
 [*] https://doc.qt.io/qt-5/windows-building.html#step-3-set-the-environment-variables
 
-### TroubleShooting
+### Troubleshoot
 Some of the errors you might face during building with conan:
 1. **Mismatched Compiler version** - During conan build if you run into this error it is because MSVC version is not up-to-date. For eg. If you are using Visual Studio 15 then MSVC version should be greater than 1910 ( you can find appropriate ranges in conanbuildinfo.cmake ). So update your Visual Studio to get rid of this.
 
 2. **Missing Executables error** - If you get even after marked as resolved by conan. Check if the executable is present in <User_name>/.conan/data/installer/<executable_name>, make sure this location is appended to new %PATH% (after running activate.bat). 
 
-3. **Missing DLL's** - After successful build when you try to open the executable you may encounter Missing Qt5Quick.dll etc. To solve this add <Your_QT_directory>/Tools/QtCreator/bin to PATH variable. Make sure you 64 bit Qt version or else the application fails to open.
+3. **Missing DLL's** - After successful build when you try to open the executable you may encounter Missing Qt5Quick.dll etc. To solve this add <Your_QT_directory>/msvc20*_64/bin to PATH variable. Make sure you are using 64-bit Qt version or else the application fails to open.
 
 ### Build QtWebKit with MinGW (not tested yet)
 In MSYS shell with right gcc and g++ compilers in $PATH run
