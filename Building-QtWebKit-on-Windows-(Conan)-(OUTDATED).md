@@ -1,3 +1,5 @@
+# WARNING: Following page contains obsolete information. It is left for archive purposes only
+
 This approach is used currently in CI system for building release binaries.
 
 ### Preparation
