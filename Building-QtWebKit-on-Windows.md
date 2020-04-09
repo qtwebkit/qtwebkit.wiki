@@ -3,58 +3,34 @@ This instruction requires `windows_ci` branch!
 ### Preparation
 
 * Install C++ compiler - Visual Studio >= 2015 or MinGW
-* Install CMake
 * Install latest Python 3.x
 * Install Conan with command `pip3 install conan`
 * Install Qt >= 5.6 (latest release preferred, e.g. you can get 5.14.1 from http://download.qt.io/archive/qt/5.14/5.14.1/)
-* Install [ninja](https://ninja-build.org) 
 
-
-~~**WARNING:** Building in Cygwin is not supported. Building in MSYS2 shell is possible with 3rd party patches, and only for MinGW compiler. For MSVC, use cmd.exe shell only.~~ - is this still relevant?
-
-### Experimental
-* cd Tools/qt/
-* py qtwebkit-windows.py -h (To show list of options then run as required)
-```
-py qtwebkit-windows.py --cmakeargs="-DCMAKE_BUILD_TYPE=DEBUG" --install --qt="C:\Qt\5.13.1\msvc2017_64\lib\cmake\Qt5"
-
-```
 ### Build QtWebKit with MSVC
 
-In cmd.exe window with properly[*] set up environment run:
+In cmd.exe window run:
 ```
-mkdir build
-cd build
-conan remote add bincrafters https://api.bintray.com/conan/bincrafters/public-conan
-conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
-conan install ../Tools/qt/conanfile.py
-activate.bat
-set CC=cl
-set CXX=cl
-cmake -DQT_CONAN_DIR=. -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
-ninja
+py Tools\qt\build-qtwebkit-conan.py --qt=<path_to_your_Qt_installation> [--install]
 ```
-[*] https://doc.qt.io/qt-5/windows-building.html#step-3-set-the-environment-variables
+
+If you add `--install` option, resulting QtWebKit binaries will be installed into your Qt path after successful build, and will be available for use in Qt-based projects with no additional configuration. Note that this operation may overwrite existing files in Qt path, in particular if you have different QtWebKit version installed it will be overwritten.
+
+For example, if you have Qt 5.14 installed in `C:/Qt`, then the command to build and install QtWebKit will be:
+```sh
+Tools\qt\build-qtwebkit-conan.py --qt=C:\Qt\5.14\msvc2017_64 --install
+```
+
+You can use `Tools/qt/build-qtwebkit-conan.py --help` to find out more about possible arguments. For example, it's possible to pass any custom cmake arguments via `--cmakeargs`, and ninja arguments like `-j N` or `-v` via `ninjaargs`.
+
 
 ### Troubleshoot
 Some of the errors you might face during building with conan:
 1. **Mismatched compiler version**: during conan build if you run into this error it is because MSVC version is not up-to-date. For example, if you are using Visual Studio 15 then MSVC version should be greater than 1910 ( you can find appropriate ranges in conanbuildinfo.cmake ). Update Visual Studio to get rid of this.
-
-~~2. **Missing executables error**: if you get even after marked as resolved by conan. Check if the executable is present in <User_name>/.conan/data/installer/<executable_name>, make sure this location is appended to new %PATH% (after running activate.bat).~~
-
-2. **Missing DLL's**: after successful build when you try to open the executable you may encounter `Missing Qt5Quick.dll` and similar errors. To solve this, add <Your_QT_directory>/msvc20*_64/bin to PATH variable, or use "Qt command line" (FIXME: exact name) link from main menu. You can also run windeployqt (FIXME). By default, 64-bit libraries are built, so make sure you are using 64-bit Qt version both on build steps and when running executables.
+2. **Missing DLL's**: after successful build when you try to open the executable you may encounter `Missing Qt5Quick.dll` and similar errors. To solve this, add <Your_QT_directory>/msvc20*_64/bin to PATH variable, or use corresponding "Qt <version> <compiler>" item from Start Menu. You can also use windeployqt to copy Qt dll's into your application (see https://doc.qt.io/qt-5/windows-deployment.html for more details). By default, 64-bit libraries are built, so make sure you are using 64-bit Qt version both on build steps and when running executables.
 
 FIXME: How to make 32-bit builds?
 
-### Build QtWebKit with MinGW (not tested yet)
-In MSYS shell with right gcc and g++ compilers in $PATH run
-```
-mkdir build
-cd build
-conan remote add bincrafters https://api.bintray.com/conan/bincrafters/public-conan
-conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
-conan install ../Tools/qt/conanfile.py
-./activate.sh
-cmake -DQT_CONAN_DIR=. -DCMAKE_BUILD_TYPE=Release -GNinja -DQt5_DIR=$your_Qt_path/lib/cmake/Qt5 ..
-ninja
-```
+
+### Build QtWebKit with MinGW
+TODO
