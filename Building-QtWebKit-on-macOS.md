@@ -12,11 +12,11 @@ Run
 
     Tools/qt/build-qtwebkit-conan.py --qt=<path_to_your_Qt_installation> [--install]
 
-Use `--install` to install resulting QtWebKit binaries into Qt after successful build (FIXME).
+If you add `--install` option, resulting QtWebKit binaries will be installed into your Qt path after successful build, and will be available for use in Qt-based projects with no additional configuration. Note that this operation may overwrite existing files in Qt path, in particular if you have different QtWebKit version installed it will be overwritten.
 
 For example, if you have Qt 5.14 installed in `$HOME/Qt`, then the command to build and install QtWebKit will be:
 ```sh
 Tools/qt/build-qtwebkit-conan.py --qt=$HOME/Qt/5.14/clang_64 --install
 ```
 
-You can use `Tools/qt/build-qtwebkit-conan.py --help` to find out more about possible arguments. For example, it's possible to pass any custom cmake arguments via `--cmakeargs`, and ninja arguments like `-j N` or `-v` via `ninjaargs`
+You can use `Tools/qt/build-qtwebkit-conan.py --help` to find out more about possible arguments. For example, it's possible to pass any custom cmake arguments via `--cmakeargs`, and ninja arguments like `-j N` or `-v` via `ninjaargs`.
