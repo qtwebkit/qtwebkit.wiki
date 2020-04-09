@@ -16,7 +16,7 @@ py Tools\qt\build-qtwebkit-conan.py --qt=<path_to_your_Qt_installation> [--insta
 
 If you add `--install` option, resulting QtWebKit binaries will be installed into your Qt path after successful build, and will be available for use in Qt-based projects with no additional configuration. Note that this operation may overwrite existing files in Qt path, in particular if you have different QtWebKit version installed it will be overwritten.
 
-For example, if you have Qt 5.14 installed in `C:/Qt`, then the command to build and install QtWebKit will be:
+For example, if you have Qt 5.14 installed in `C:\Qt`, then the command to build and install QtWebKit will be:
 ```sh
 Tools\qt\build-qtwebkit-conan.py --qt=C:\Qt\5.14\msvc2017_64 --install
 ```
