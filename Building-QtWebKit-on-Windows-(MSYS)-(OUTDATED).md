@@ -1,4 +1,4 @@
-**WARNING: This is not supported, use https://github.com/annulen/webkit/wiki/Building-QtWebKit-on-Windows-%28Conan%29 instead**
+# WARNING: Following page contains obsolete information. It is left for archive purposes only
 
 
 ***
