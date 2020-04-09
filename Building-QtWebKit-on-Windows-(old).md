@@ -1,4 +1,4 @@
-**WARNING: Following page contains obsolete information. It is left for archive purposes only**
+# WARNING: Following page contains obsolete information. It is left for archive purposes only
 
 # Requirements
 You must have following programs in your `PATH` environment variable:
