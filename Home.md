@@ -36,7 +36,7 @@ The next configurations are going to be supported:
 Depending on your OS, see
 * [[Building QtWebKit on Linux]]
 * [[Building QtWebKit on Windows]]
-* [[Building QtWebKit on OS X]]
+* [[Building QtWebKit on macOS]]
 
 ## Usage instructions
 
