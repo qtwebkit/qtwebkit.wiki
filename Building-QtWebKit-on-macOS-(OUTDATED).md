@@ -1,3 +1,5 @@
+# WARNING: Following page contains obsolete information. It is left for archive purposes only
+
 # Building QtWebKit on OS X
 
 ### Prerequisites
