@@ -5,11 +5,6 @@ You need to install:
 * XCode Command Line Tools - (after you installed XCode) `xcode-select --install`
 * Install Qt >= 5.6 (latest release preferred, e.g. you can get 5.14.1 from http://download.qt.io/archive/qt/5.14/5.14.1/)
 * Install Conan with command `pip3 install conan`, or with `brew install conan` if you are already using [Homebrew](http://brew.sh)
-* Execute following commands:
-```sh
-conan remote add bincrafters https://api.bintray.com/conan/bincrafters/public-conan
-conan remote add qtproject https://api.bintray.com/conan/qtproject/conan
-```
 
 ### Building
 
