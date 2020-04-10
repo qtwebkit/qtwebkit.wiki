@@ -1,4 +1,4 @@
-This instruction requires `windows_ci` branch!
+**Note**: This instruction works with tip of `qtwebkit-5.212` branch and is not supported for any released versions yet!
 
 ### Preparation
 
