@@ -21,13 +21,13 @@ For example, if you have Qt 5.14 installed in `C:\Qt`, then the command to build
 Tools\qt\build-qtwebkit-conan.py --qt=C:\Qt\5.14\msvc2017_64 --install
 ```
 
-You can use `Tools/qt/build-qtwebkit-conan.py --help` to find out more about possible arguments. For example, it's possible to pass any custom cmake arguments via `--cmakeargs`, and ninja arguments like `-j N` or `-v` via `ninjaargs`.
+You can use `Tools\qt\build-qtwebkit-conan.py --help` to find out more about possible arguments. For example, it's possible to pass any custom cmake arguments via `--cmakeargs`, and ninja arguments like `-j N` or `-v` via `ninjaargs`.
 
 
 ### Troubleshoot
 Some of the errors you might face during building with conan:
 1. **Mismatched compiler version**: during conan build if you run into this error it is because MSVC version is not up-to-date. For example, if you are using Visual Studio 15 then MSVC version should be greater than 1910 ( you can find appropriate ranges in conanbuildinfo.cmake ). Update Visual Studio to get rid of this.
-2. **Missing DLL's**: after successful build when you try to open the executable you may encounter `Missing Qt5Quick.dll` and similar errors. To solve this, add <Your_QT_directory>/msvc20*_64/bin to PATH variable, or use corresponding "Qt <version> <compiler>" item from Start Menu. You can also use windeployqt to copy Qt dll's into your application (see https://doc.qt.io/qt-5/windows-deployment.html for more details). By default, 64-bit libraries are built, so make sure you are using 64-bit Qt version both on build steps and when running executables.
+2. **Missing DLL's**: after successful build when you try to open the executable you may encounter `Missing Qt5Quick.dll` and similar errors. To solve this, add <Your_QT_directory>\msvc20*_64\bin to PATH variable, or use corresponding "Qt <version> <compiler>" item from Start Menu. You can also use windeployqt to copy Qt dll's into your application (see https://doc.qt.io/qt-5/windows-deployment.html for more details). By default, 64-bit libraries are built, so make sure you are using 64-bit Qt version both on build steps and when running executables.
 
 FIXME: How to make 32-bit builds?
 
