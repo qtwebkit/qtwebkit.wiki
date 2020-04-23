@@ -1,5 +1,7 @@
 # WARNING: Following page contains obsolete information. It is left for archive purposes only
 
+Please use https://github.com/qtwebkit/qtwebkit/wiki/Building-QtWebKit-on-Windows instead.
+
 # Requirements
 You must have following programs in your `PATH` environment variable:
 
