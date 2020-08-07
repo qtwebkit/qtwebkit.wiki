@@ -17,6 +17,8 @@ py Tools\qt\build-qtwebkit-conan.py --qt=<path_to_your_Qt_installation>
 
 If you add `--install` option, resulting QtWebKit binaries will be installed into your Qt path after successful build, and will be available for use in Qt-based projects with no additional configuration. Note that this operation may overwrite existing files in Qt path, in particular if you have different QtWebKit version installed it will be overwritten.
 
+If you add `--build_type=Debug` option, debug configuration of QtWebKit will be built instead of release (default).
+
 `--compiler` option allows to choose compiler. Possible options on Windows are `msvc` (for Visual Studio) and `gcc` (for MinGW). Alternatively, you can specify `--profile` option with name of [Conan profile](https://docs.conan.io/en/latest/reference/profiles.html) to use. If neither `--compiler` not `--profile` options are specified, script will use default Conan profile with autodetected compiler.
 
 For example, if you have Qt 5.14 installed in `C:\Qt`, then the command to build QtWebKit with Visual Studio will be:
