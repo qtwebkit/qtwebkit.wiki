@@ -33,5 +33,5 @@ You can use `Tools\qt\build-qtwebkit-conan.py --help` to find out more about pos
 Some of the errors you might face during building with conan:
 1. **Mismatched compiler version**: during conan build if you run into this error it is because MSVC version is not up-to-date. For example, if you are using Visual Studio 15 then MSVC version should be greater than 1910 ( you can find appropriate ranges in conanbuildinfo.cmake ). Update Visual Studio to get rid of this.
 2. **Missing DLL's**: after successful build when you try to open the executable you may encounter `Missing Qt5Quick.dll` and similar errors. To solve this, add <Your_QT_directory>\msvc20*_64\bin to PATH variable, or use corresponding "Qt <version> <compiler>" item from Start Menu. You can also use windeployqt to copy Qt dll's into your application (see https://doc.qt.io/qt-5/windows-deployment.html for more details). By default, 64-bit libraries are built, so make sure you are using 64-bit Qt version both on build steps and when running executables.
-
+3. **Using pre-installed Python 3 in Windows 10 May 2019 Update**: After May 2019 Update Windows 10 comes with pre-installed Python 3. To use it, you need to install it first. The simplest way to activate it is to launch it: double click on the stubbed executable to open Windows Store where you can install bundled Python.
 
