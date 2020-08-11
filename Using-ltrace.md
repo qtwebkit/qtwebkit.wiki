@@ -7,10 +7,18 @@ ltrace -C -e '*WebCore*@libQt5WebKit.so*' -o bad.log \
 ```
 
 * `-C` - demangle C++ symbols
-* `@libQt5WebKit.so*` - trace calls only in `libQt5WebKit.so` library
-* `*WebCore*` - filter out symbols that are not from `WebCore`
+* `@libQt5WebKit.so*` - trace calls made from `libQt5WebKit.so` library
+* `*WebCore*` - filter out symbols that don't include `WebCore` in their name (here `WebCore` namespace was meant)
 * `-o bad.log` - save all output to file for further analysis with `grep` :)
 
-Also ltrace can attach to running process with `-p PID` argument, which is useful when start up takes too much time under ltrace.
+
+### Filtering by library of implementation
+
+Filter of `-e` (part which follows `@`) selects libraries from which calls are made. To filter libraries where called symbols are implemented use `-l` option.
+
+### Attach to PID
+
+Use `-p PID` to attach to running process
+
 
 BTW, don't forget that `strace` utility (or similar, like `sysdig`, `dtruss`) is useful if you are interested in syscalls.
