@@ -11,4 +11,6 @@ ltrace -C -e '*WebCore*@libQt5WebKit.so*' -o bad.log \
 * `*WebCore*` - filter out symbols that are not from `WebCore`
 * `-o bad.log` - save all output to file for further analysis with `grep` :)
 
+Also ltrace can attach to running process with `-p PID` argument, which is useful when start up takes too much time under ltrace.
+
 BTW, don't forget that `strace` utility (or similar, like `sysdig`, `dtruss`) is useful if you are interested in syscalls.
