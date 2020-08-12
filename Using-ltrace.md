@@ -22,3 +22,7 @@ Use `-p PID` to attach to running process
 
 
 BTW, don't forget that `strace` utility (or similar, like `sysdig`, `dtruss`) is useful if you are interested in syscalls.
+
+### Troubleshoot
+
+For library functions only dynamic symbols (i.e. those shown in `objdump -T` output) can be traced
