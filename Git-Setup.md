@@ -23,6 +23,11 @@ If you are not working with layout tests, you can save a lot of space and speed 
 
 Switching branches leads to full recompilation of the project. So, it's a better idea to have a separate `git worktree` for each branch you are working with. All worktrees share the same `.git` repository, so it's not duplicated
 
+### Visualize intraline differences in output of `git diff`, `git log -p` etc.
+
+* Install [diffr](https://github.com/mookid/diffr)
+* Follow https://github.com/mookid/diffr#integration-with-git
+
 ### Further reduce duplication of data by using reflinks (Linux)
 
 Currently there are two Linux filesystems which support copy-on-write deduplication (aka reflinks): Btrfs and XFS (the latter requires special option when creating filesystem initially). Using
