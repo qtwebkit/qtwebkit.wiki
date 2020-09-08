@@ -135,6 +135,11 @@ TEST_RUNNER_TEST_PLUGIN_PATH= TEST_RUNNER_INJECTED_BUNDLE_FILENAME=WebKitBuild/R
 
 ```Tools/Scripts/run-javascriptcore-tests --qt --root=WebKitBuild/Release --no-build```
 
+Test results can be found in `$root/bin/jsc-stress-results` - note that unlike layout tests they are in `bin` subdir.
+
+* `--filter` - regexp to filter tests
+
+
 ### Windows
 * Add `perl` before the script name
 * Add 'c:\msys64\usr\bin` to `PATH` (for `make` and `sh`)
