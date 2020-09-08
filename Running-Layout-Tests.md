@@ -16,7 +16,7 @@ Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=8
 
 # Run a few (e.g. failed) tests with Release build
 Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=8 -p \
-    --results-directory=./tmp test1 test2 ...
+    -v --results-directory=./tmp test1 test2 ...
 
 # Run all tests with Debug build
 Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=8 -p \
@@ -67,10 +67,11 @@ To open rebaseline-server UI in QtWebKit, use
 
 ```
 Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=4 \
-    -p --debug canvas compositing fast js
+    -v -p --debug canvas compositing fast js
 ```
 Here:
 * `-1` - Test WebKit 1, not WebKit 2
+* `-v` - Print result of every test instead of just failed ones
 * `-p` - Enable pixel tests
 * `--child-processes=4` - Run 4 tests in parallel. In most cases you want to make it equal or less than CPU cores number (otherwise tests can start timing out because of CPU drain). However, when dealing with test sets with lots of timeout it makes sense to increase number of processes to make more DRTs waiting for nothing in parallel.
 * `--no-new-test-results` - Don't create expectations when they are missing
