@@ -133,7 +133,10 @@ TEST_RUNNER_TEST_PLUGIN_PATH= TEST_RUNNER_INJECTED_BUNDLE_FILENAME=WebKitBuild/R
 
 # Running JSC tests
 
-```Tools/Scripts/run-javascriptcore-tests --qt --root=WebKitBuild/Release --no-build --make-runner --child-processes=8```
+```
+Tools/Scripts/run-javascriptcore-tests --qt --root=WebKitBuild/Release --no-build \
+    --make-runner --child-processes=8
+```
 
 Test results can be found in `$root/bin/jsc-stress-results` - note that unlike layout tests they are in `bin` subdir.
 
