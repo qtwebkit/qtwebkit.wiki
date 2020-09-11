@@ -76,6 +76,19 @@ https://github.com/qt/qt5/tree/5.13/coin/provisioning/common/windows/conan_manif
 
 When Conan builds binary package, it produces manifests, which should be copied to qt5 repository. To update package in coin we should change required package versions in all conan files, and also update all mainfests.
 
+### Updating packages
+
+* Make necessary changes in conan-* repositories
+* Add new tag in each repository (otherwise CI doesn't upload resulting packages)
+* If necessary create new branch in coin-provisioning:
+    * E.g. from 5.14 branch `git checkout -b 5.15`
+    * Remove "provisioning" patches which were upstreamed to qt5
+    * Run sync_code.sh and sync_conanfiles.sh
+    * cherry-pick MODIFICATION patch
+* Push changes to coin-provisioning (or rebuild latest commit if nothing changed)
+* Download new manifests from Appveyor and replace old manifests in qt5 repo with new ones
+
+
 ### Troubleshoot: provisioning errors in Coin
 
 If provisioning error happens, it's likely caused by one of two reasons:
