@@ -85,7 +85,10 @@ When Conan builds binary package, it produces manifests, which should be copied 
     * Remove "provisioning" patches which were upstreamed to qt5
     * Run sync_code.sh and sync_conanfiles.sh
     * cherry-pick MODIFICATION patch
-* Push changes to coin-provisioning (or rebuild latest commit if nothing changed)
+* Change package versions in all qtwebkit.txt files
+* Update generate_conan_wiki.pl and regenerate table for this wiki page
+* Push changes to coin-provisioning
+* If everything is ok, make tag and push it
 * Download new manifests from Appveyor and replace old manifests in qt5 repo with new ones
 
 
