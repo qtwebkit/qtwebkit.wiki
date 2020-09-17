@@ -79,6 +79,8 @@ or if you build with `ninja` (default behavior of `build-webkit`, if `ninja` is 
 
     cd WebKitBuild/Release && sudo ninja install
 
+(Note that you don't need `sudo` if you are installing into user-writable location)
+
 ### Installation Troubleshoot
 
 If you are building with ninja and see error like this:
