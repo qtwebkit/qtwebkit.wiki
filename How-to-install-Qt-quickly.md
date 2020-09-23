@@ -28,5 +28,5 @@ Adjust --output to desired location
 
 ### QtWebKit
 
-    QTDIR=/c/Qt5.15.1/5.15.1/gcc_64 QTWEBKIT_BRANCH=5.212 QTWEBKIT_BUILD_NUMBER=1600797502 \
+    QTDIR=/c/Qt5.15.1/5.15.1/mingw81_32 QTWEBKIT_BRANCH=5.212 QTWEBKIT_BUILD_NUMBER=1600797502 \
       ./install-qtwebkit Windows_7-Mingw-Windows-Windows_7-X86
