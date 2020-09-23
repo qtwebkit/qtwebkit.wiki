@@ -18,9 +18,9 @@ Adjust --output to desired location
 
      python -m pip install requests semantic_version lxml
 
-### Base Qt modules
+### Base Qt modules + MinGW toolchain
 
-    python 3rdparty/qt-downloader windows desktop 5.15.1 win32_mingw81 --output /c/Qt5.15.1  --qt_modules="qtbase qtdeclarative qtlocation qtmultimedia qtsensors qtwebchannel qtwinextras"
+    python 3rdparty/qt-downloader windows desktop 5.15.1 win32_mingw81 --output /c/Qt5.15.1  --qt_modules="qtbase qtdeclarative qtlocation qtmultimedia qtsensors qtwebchannel qtwinextras" --mingw win32_mingw810
 
 ### QtWebKit
 
