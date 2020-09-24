@@ -33,7 +33,7 @@ Adjust --output to desired location
 
 
 
-## Windows/MinGW x86_65
+## Windows/MinGW x86_64
 
 ### Python deps
 
