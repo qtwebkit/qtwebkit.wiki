@@ -131,6 +131,7 @@ TEST_RUNNER_TEST_PLUGIN_PATH= TEST_RUNNER_INJECTED_BUNDLE_FILENAME=WebKitBuild/R
 ```
 ### Troubleshoot
 * With recent Perl versions you must install CGI module explicitly
+* Make sure that `/usr/share/hyphen/hyph_en_US.dic` file exists. It's provided by `hyphen-en-us` package on Debian. On Gentoo I had to use `ACCEPT_KEYWORDS=~amd64 USE=l10n_en-US emerge app-dicts/myspell-en`
 
 # Running JSC tests
 
