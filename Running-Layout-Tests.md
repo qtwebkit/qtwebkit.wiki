@@ -132,6 +132,37 @@ TEST_RUNNER_TEST_PLUGIN_PATH= TEST_RUNNER_INJECTED_BUNDLE_FILENAME=WebKitBuild/R
 ### Troubleshoot
 * With recent Perl versions you must install CGI module explicitly
 * Make sure that `/usr/share/hyphen/hyph_en_US.dic` file exists. It's provided by `hyphen-en-us` package on Debian. On Gentoo I had to use `ACCEPT_KEYWORDS=~amd64 USE=l10n_en-US emerge app-dicts/myspell-en`
+* To perform builds and/or tests under root (e.g. in container), set `JHBUILD_RUN_AS_ROOT` environment variable to any value. in our docker images it is set by default
+* If JHBuild fails in the middle without any error message, it's possible that patch file is missing. You can see error message if you apply this patch
+```diff
+diff --git a/Tools/jhbuild/jhbuild-wrapper b/Tools/jhbuild/jhbuild-wrapper
+index 99043ca2a417..a83c9f45ec23 100755
+--- a/Tools/jhbuild/jhbuild-wrapper
++++ b/Tools/jhbuild/jhbuild-wrapper
+@@ -124,4 +124,4 @@ if os.environ.has_key('UNDER_JHBUILD') and os.environ.has_key('ACLOCAL_FLAGS'):
+ 
+ ensure_jhbuild(platform)
+ 
+-os.execve(jhbuild_path, [jhbuild_path, '--exit-on-error', '--no-interact', '-f', jhbuildutils.get_config_file_for_platform(platform)] + sys.argv[2:], os.environ)
++os.execve(jhbuild_path, [jhbuild_path, '-f', jhbuildutils.get_config_file_for_platform(platform)] + sys.argv[2:], os.environ)
+```
+See also https://gitlab.gnome.org/GNOME/jhbuild/-/issues/74
+* If RWT hangs after starting first test, or in other case when you suspect there should be error but it's not there, it's possible that subprocess just has its stderr muted. Try something like
+```diff
+diff --git a/Tools/Scripts/webkitpy/port/xvfbdriver.py b/Tools/Scripts/webkitpy/port/xvfbdriver.py
+index 008b97e410fc..caf45b65e3ef 100644
+--- a/Tools/Scripts/webkitpy/port/xvfbdriver.py
++++ b/Tools/Scripts/webkitpy/port/xvfbdriver.py
+@@ -82,7 +82,7 @@ class XvfbDriver(Driver):
+         if self._port._should_use_jhbuild():
+             run_xvfb = self._port._jhbuild_wrapper + run_xvfb
+         with open(os.devnull, 'w') as devnull:
+-            self._xvfb_process = self._port.host.executive.popen(run_xvfb, stderr=devnull, env=environment)
++            self._xvfb_process = self._port.host.executive.popen(run_xvfb, env=environment)
+             display_id = self._xvfb_read_display_id(read_fd)
+ 
+         self._xvfb_close_pipe((read_fd, write_fd))
+```
 
 # Running JSC tests
 
