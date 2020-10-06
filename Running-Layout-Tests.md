@@ -4,6 +4,7 @@
 - Run `find WebKitBuild/DependenciesQT/Source/ -name '*.debug' -exec cp {} WebKitBuild/DependenciesQT/Root/lib \;` (workaround for bug #402)
 - (Re)build QtWebKit with the above content in place using `Tools/Scripts/build-webkit`
 - Clone the [test-fonts](https://github.com/qtwebkit/test-fonts) repo and export the `WEBKIT_TESTFONTS` variable to point to it.
+- (Optionally) Run `. Tools/qt/set-core-path.sh <path>`, where <path> is a path were core dumps can be written. See "Dealing with test crashes" below.
 
 # Running tests
 
@@ -25,15 +26,9 @@ Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=8
 
 # Dealing with test crashes
 
-Run
-```
-. Tools/qt/set-core-path.sh <path>
-```
-to enable writing core dumps to desired path (relative or absolute). When you run `run-webkit-tests` in the same shell after that, core dumps will be automatically processed with gdb and you will see backtraces in test results page.
+When you run `run-webkit-tests` in the same shell where you have sourced `set-core-path.sh`, core dumps are automatically processed with gdb and resulting backtraces are added to test results. However, backtraces are not removed after processing, so you will eventually need to clean up them manually to save space.
 
 You can also run `DumpRenderTree` with gdb directly, but it may be hard to set up in case of network tests or use of xvfb.
-
-**Warning**: Core dumps may take a lot of space, so you want to remove them periodically. 
 
 When done with core dumps, prevent their creation to avoid disk filling
 ```
