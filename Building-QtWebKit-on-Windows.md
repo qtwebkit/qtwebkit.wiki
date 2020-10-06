@@ -30,7 +30,7 @@ You can use `Tools\qt\build-qtwebkit-conan.py --help` to find out more about pos
 
 ### Build performance on Windows
 
-Windows is known to run a few background services which can dramatically decrease build performance. If you don't have appropriate system tuning yet, you may find following PowerShell script useful:
+By default Windows is running Windows Defender services which can dramatically decrease build performance. If you don't have appropriate system tuning yet, you may find following PowerShell script useful:
 ```powershell
 Set-MpPreference -DisableRealtimeMonitoring $true
 Set-MpPreference -DisableArchiveScanning $true
