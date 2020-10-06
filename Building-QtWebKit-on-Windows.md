@@ -28,6 +28,26 @@ Tools\qt\build-qtwebkit-conan.py --compiler=msvc --qt=C:\Qt\5.14\msvc2017_64 --i
 
 You can use `Tools\qt\build-qtwebkit-conan.py --help` to find out more about possible arguments. For example, it's possible to pass any custom cmake arguments via `--cmakeargs`, and ninja arguments like `-j N` or `-v` via `ninjaargs`.
 
+### Build performance on Windows
+
+Windows is known to run a few background services which can dramatically decrease build performance. If you don't have appropriate system tuning yet, you may find following PowerShell script useful:
+```powershell
+Set-MpPreference -DisableRealtimeMonitoring $true
+Set-MpPreference -DisableArchiveScanning $true
+Set-MpPreference -DisableBehaviorMonitoring $true
+sc.exe config TrustedInstaller start=disabled; sc.exe stop TrustedInstaller
+sc.exe config wuauserv start=disabled; sc.exe stop wuauserv
+Add-MpPreference -ExclusionPath C:\
+Add-MpPreference -ExclusionProcess cmake.exe
+Add-MpPreference -ExclusionProcess cl.exe
+Add-MpPreference -ExclusionProcess link.exe
+
+Add-MpPreference -ExclusionProcess g++.exe
+Add-MpPreference -ExclusionProcess ld.exe
+Add-MpPreference -ExclusionProcess mingw32-make.exe
+```
+
+Note that it should be used with care, as it can weaken security of your system!
 
 ### Troubleshoot
 Some of the errors you might face during building with conan:
