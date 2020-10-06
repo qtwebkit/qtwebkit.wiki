@@ -31,7 +31,9 @@ Run
 ```
 to enable writing core dumps to desired path (relative or absolute). When you run `run-webkit-tests` in the same shell after that, core dumps will be automatically processed with gdb and you will see backtraces in test results page.
 
-*Warning*: Core dumps may take a lot of space, so you want to remove them periodically. 
+You can also run `DumpRenderTree` with gdb directly, but it may be hard to set up in case of network tests or use of xvfb.
+
+**Warning**: Core dumps may take a lot of space, so you want to remove them periodically. 
 
 When done with core dumps, prevent their creation to avoid disk filling
 ```
