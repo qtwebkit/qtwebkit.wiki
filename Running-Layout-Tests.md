@@ -23,27 +23,17 @@ Tools/Scripts/run-webkit-tests --qt -1 --no-new-test-results --child-processes=8
     --debug
 ```
 
-# Core dumps
+# Dealing with test crashes
 
-- run this command as super-user: 
+Run
 ```
-$ su
-# echo "$(pwd)/coredumps/core-pid_%p-_-process_%e" > /proc/sys/kernel/core_pattern
-# ^D
+. Tools/qt/set-core-path.sh <path>
 ```
-- enable core dumps: 
-```
-$ ulimit -c unlimited
-```
-- create dir and set the WEBKIT_CORE_DUMPS_DIRECTORY environment variable: 
-```
-$ mkdir -p $(pwd)/coredumps
-$ export WEBKIT_CORE_DUMPS_DIRECTORY=$(pwd)/coredumps
-```
+to enable writing core dumps to desired path (relative or absolute). When you run `run-webkit-tests` in the same shell after that, core dumps will be automatically processed with gdb and you will see backtraces in test results page.
 
-**WARNING**: results page suggests to use `%E` instead of `%e`, but actually script looks for name without path. Problem is that `%e` will use thread name if it is set, instead of executable name.
+*Warning*: Core dumps may take a lot of space, so you want to remove them periodically. 
 
-* When done with core dumps, prevent their creation to avoid disk filling
+When done with core dumps, prevent their creation to avoid disk filling
 ```
 $ ulimit -c 0
 ```
