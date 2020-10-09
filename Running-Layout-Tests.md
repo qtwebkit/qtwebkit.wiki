@@ -165,7 +165,8 @@ Test results can be found in `$root/bin/jsc-stress-results` - note that unlike l
 
 ### Windows
 * Add `perl` before the script name
-* Add 'c:\msys64\usr\bin` to `PATH` (for `make` and `sh`)
+* Add `c:\msys64\usr\bin` to `PATH` (for `make` and `sh`)
+Note: in qtwebkit-dev it's also possible to use ruby runner instead of make, though it's probably slower
 
 ### run-layout-jsc
 
