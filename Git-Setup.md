@@ -1,4 +1,4 @@
-See also https://trac.webkit.org/wiki/UsingGitWithWebKit
+See also https://trac.webkit.org/wiki/UsingGitWithWebKit. You may also be interested in [[Git Tricks]].
 
 ### Use latest version of git
 
